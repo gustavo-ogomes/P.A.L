@@ -1,0 +1,59 @@
+/* -------- RESPONSIVIDADE -------- */
+
+/* Tablets e celulares grandes */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        padding: 15px;
+    }
+
+    header img {
+        max-width: 120px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header .btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Celulares pequenos */
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    header img {
+        max-width: 100px;
+        margin-bottom: 10px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .nav-buttons {
+        display: flex;
+        flex-direction: column; /* bota os botões embaixo um do outro */
+        align-items: center;
+        gap: 10px;
+    }
+
+    .container {
+        grid-template-columns: 1fr; /* apenas 1 card por linha */
+        gap: 15px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card img {
+        width: 100px;
+        height: 100px;
+    }
+}
